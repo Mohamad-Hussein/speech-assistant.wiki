@@ -13,6 +13,8 @@ python3 -m  pip install PyAudio
 ## GUI not rendering
 This is an issue with customtkinter and conda's libraries for the rendering. The problem looks like this:
 
+![image](https://github.com/user-attachments/assets/2e6048f4-57b4-41a4-a334-fbd91a1e3427)
+
 Download specific tkinter files by adding this line under `dependencies` in your .yaml file:
 
 ```yaml
